@@ -10,6 +10,24 @@ one project at a time.
 
 ---
 
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/srija-das-736b3131a)
+
+[![Instagram](https://img.shields.io/badge/Instagram-Profile-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/srija.aa._)
+
+
+## 🛠️ Tech Stack & Tools
+
+**Languages:**  
+[![Languages](https://skillicons.dev/icons?i=python,java,cpp)](https://skillicons.dev)
+
+**Database:**  
+[![Database](https://skillicons.dev/icons?i=mysql)](https://skillicons.dev)
+
+**Tools:**  
+[![Tools](https://skillicons.dev/icons?i=vscode,github,docker,discord)](https://skillicons.dev)
+
+
 ## 🧩 A little about me
 
 - 🎓 Currently pursuing B.Tech
@@ -53,3 +71,7 @@ Beyond technology, I enjoy activities that help me stay creative, confident, and
 - 🎤 Public Speaking — developing communication and presentation skills
 - 🎶 Singing — a creative outlet I genuinely enjoy
 - 📚 Exploring new ideas, technologies, and areas of interest
+
+
+
+
